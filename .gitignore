@@ -1,0 +1,6 @@
+.env
+node_modules/
+bot.log
+bot.err
+err.txt
+out.txt
